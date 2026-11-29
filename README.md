@@ -1,3 +1,5 @@
+![Project Cover](network-project-cover.jpg)
+
 # Inter-VLAN Routing Lab (Router-on-a-Stick)
 
 A Cisco Packet Tracer networking lab implementing Inter-VLAN Routing across four segmented VLANs—including an IoT network—using **802.1q trunking** and **Router-on-a-Stick** subinterfaces.
