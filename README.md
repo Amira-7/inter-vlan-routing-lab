@@ -35,22 +35,22 @@ Verification of `802.1q` trunking status on `Gig0/1` and `Gig0/2` of `SW-Core`.
 ### 4. Inter-VLAN Ping Test (VLAN 20 to VLAN 10)
 Successful ping from wireless client Emp3 (VLAN 20) to Server-Corp (VLAN 10), confirming inter-VLAN connectivity with 0% packet loss.
 
-![Emp3 to Server-Corp Ping Test](Emp3.png)
+![Emp3 to Server-Corp Ping Test](4-emp3-to-server-ping.png)
 
 ### 5. Inter-VLAN Ping Test (VLAN 20 to VLAN 30)
 Testing cross-VLAN reachability from `Emp 3` (`VLAN 20`) to `192.168.30.10` (`VLAN 30`) with `0%` packet loss.
 
-![Ping Test](4-ping-inter-vlan-test.png)
+![Ping Test](5-ping-inter-vlan-test.png)
 
 ### 6. ICMP / PDU Connectivity Tests
 Verification of successful ICMP/PDU tests across VLANs—including from `Motion-Sensor` (`VLAN 40`) to `IT-PC 1` (`VLAN 30`).
 
-![PDU Successful Status](5-pdu-successful-status.png)
+![PDU Successful Status](6-pdu-successful-status.png)
 
 ### 7. Web Server Access Verification
 Accessing the web server (`http://192.168.10.10`) from the browser on `PC-Admin` to confirm end-to-end service reachability.
 
-![Web Server Access](6-web-server-access.png)
+![Web Server Access](7-web-server-access.png)
 
 ## Key Takeaways
 
