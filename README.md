@@ -32,12 +32,12 @@ Verification of `802.1q` trunking status on `Gig0/1` and `Gig0/2` of `SW-Core`.
 
 ![SW-Core Trunk](3-sw-core-trunk.png)
 
-### 4. Emp3 to Server-Corp Ping Test
+### 4. Inter-VLAN Ping Test (VLAN 20 to VLAN 10)
 Successful ping from wireless client Emp3 (VLAN 20) to Server-Corp (VLAN 10), confirming inter-VLAN connectivity with 0% packet loss.
 
 ![Emp3 to Server-Corp Ping Test](Emp3.png)
 
-### 5. Inter-VLAN Ping Test
+### 5. Inter-VLAN Ping Test (VLAN 20 to VLAN 30)
 Testing cross-VLAN reachability from `Emp 3` (`VLAN 20`) to `192.168.30.10` (`VLAN 30`) with `0%` packet loss.
 
 ![Ping Test](4-ping-inter-vlan-test.png)
